@@ -1,0 +1,429 @@
+{
+  "model_version": "ml05-demand-v1.0",
+  "trained_at_utc": "2026-12-13T07:43:52.528647+00:00",
+  "best_model_name": "GradientBoosting",
+  "data_origins": [
+    "SYNTHETIC"
+  ],
+  "split_info": {
+    "train_rows": 350,
+    "test_rows": 120,
+    "split_date": "2026-11-07",
+    "train_date_range": [
+      "2026-10-01",
+      "2026-11-06"
+    ],
+    "test_date_range": [
+      "2026-11-07",
+      "2026-11-18"
+    ]
+  },
+  "conformal_q90": 21.037,
+  "evaluation_table": [
+    {
+      "model_name": "SeasonalRollingBaseline",
+      "is_baseline": true,
+      "train_mae": 12.51,
+      "train_rmse": 19.505,
+      "test_mae": 8.906,
+      "test_rmse": 12.042,
+      "test_r2": 0.9266,
+      "test_mape_pct": 14.18
+    },
+    {
+      "model_name": "RidgeRegression",
+      "is_baseline": false,
+      "train_mae": 13.934,
+      "train_rmse": 18.869,
+      "test_mae": 11.514,
+      "test_rmse": 14.725,
+      "test_r2": 0.8903,
+      "test_mape_pct": 23.34
+    },
+    {
+      "model_name": "RandomForest",
+      "is_baseline": false,
+      "train_mae": 8.449,
+      "train_rmse": 12.125,
+      "test_mae": 9.3,
+      "test_rmse": 12.022,
+      "test_r2": 0.9269,
+      "test_mape_pct": 14.37
+    },
+    {
+      "model_name": "GradientBoosting",
+      "is_baseline": false,
+      "train_mae": 9.728,
+      "train_rmse": 13.601,
+      "test_mae": 9.14,
+      "test_rmse": 12.002,
+      "test_r2": 0.9271,
+      "test_mape_pct": 15.29
+    }
+  ],
+  "per_item_errors": [
+    {
+      "item_id": "ITEM-01",
+      "item_name": "Masala Veg Thali",
+      "test_samples": 24,
+      "mae": 9.415,
+      "rmse": 12.458,
+      "mean_actual": 77.42,
+      "mean_predicted": 75.24
+    },
+    {
+      "item_id": "ITEM-02",
+      "item_name": "Paneer Biryani Bowl",
+      "test_samples": 24,
+      "mae": 7.464,
+      "rmse": 10.691,
+      "mean_actual": 56.71,
+      "mean_predicted": 57.22
+    },
+    {
+      "item_id": "ITEM-03",
+      "item_name": "Samosa & Chutney (2pc)",
+      "test_samples": 24,
+      "mae": 10.355,
+      "rmse": 12.849,
+      "mean_actual": 97.33,
+      "mean_predicted": 95.56
+    },
+    {
+      "item_id": "ITEM-04",
+      "item_name": "Curd Rice & Pickle",
+      "test_samples": 24,
+      "mae": 6.869,
+      "rmse": 8.882,
+      "mean_actual": 48.96,
+      "mean_predicted": 47.53
+    },
+    {
+      "item_id": "ITEM-05",
+      "item_name": "Grilled Sandwich Combo",
+      "test_samples": 24,
+      "mae": 11.598,
+      "rmse": 14.382,
+      "mean_actual": 75.33,
+      "mean_predicted": 75.3
+    }
+  ],
+  "top_3_error_examples": [
+    {
+      "service_date": "2026-11-10",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM-01",
+      "item_name": "Masala Veg Thali",
+      "day_type": "Weekday",
+      "event_flag": 0,
+      "stockout_censored": true,
+      "units_sold": 148,
+      "estimated_unconstrained_demand": 175.0,
+      "predicted_demand": 141.03,
+      "abs_error": 33.97
+    },
+    {
+      "service_date": "2026-11-11",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-03",
+      "item_name": "Samosa & Chutney (2pc)",
+      "day_type": "Weekday",
+      "event_flag": 0,
+      "stockout_censored": true,
+      "units_sold": 157,
+      "estimated_unconstrained_demand": 186.0,
+      "predicted_demand": 154.98,
+      "abs_error": 31.02000000000001
+    },
+    {
+      "service_date": "2026-11-17",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-05",
+      "item_name": "Grilled Sandwich Combo",
+      "day_type": "Weekday",
+      "event_flag": 0,
+      "stockout_censored": true,
+      "units_sold": 115,
+      "estimated_unconstrained_demand": 136.0,
+      "predicted_demand": 105.12,
+      "abs_error": 30.879999999999995
+    }
+  ],
+  "holdout_predictions_sample": [
+    {
+      "service_date": "2026-11-16",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-01",
+      "item_name": "Masala Veg Thali",
+      "actual_demand": 33.0,
+      "units_sold": 33,
+      "stockout_censored": false,
+      "predicted_demand": 31.64,
+      "baseline_demand": 34.27
+    },
+    {
+      "service_date": "2026-11-16",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-02",
+      "item_name": "Paneer Biryani Bowl",
+      "actual_demand": 22.0,
+      "units_sold": 22,
+      "stockout_censored": false,
+      "predicted_demand": 28.57,
+      "baseline_demand": 28.1
+    },
+    {
+      "service_date": "2026-11-16",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-03",
+      "item_name": "Samosa & Chutney (2pc)",
+      "actual_demand": 159.0,
+      "units_sold": 159,
+      "stockout_censored": false,
+      "predicted_demand": 144.61,
+      "baseline_demand": 158.69
+    },
+    {
+      "service_date": "2026-11-16",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-04",
+      "item_name": "Curd Rice & Pickle",
+      "actual_demand": 16.0,
+      "units_sold": 16,
+      "stockout_censored": false,
+      "predicted_demand": 25.64,
+      "baseline_demand": 21.93
+    },
+    {
+      "service_date": "2026-11-16",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-05",
+      "item_name": "Grilled Sandwich Combo",
+      "actual_demand": 108.0,
+      "units_sold": 108,
+      "stockout_censored": false,
+      "predicted_demand": 105.58,
+      "baseline_demand": 108.34
+    },
+    {
+      "service_date": "2026-11-17",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM-01",
+      "item_name": "Masala Veg Thali",
+      "actual_demand": 140.0,
+      "units_sold": 140,
+      "stockout_censored": false,
+      "predicted_demand": 136.85,
+      "baseline_demand": 147.16
+    },
+    {
+      "service_date": "2026-11-17",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM-02",
+      "item_name": "Paneer Biryani Bowl",
+      "actual_demand": 91.0,
+      "units_sold": 91,
+      "stockout_censored": false,
+      "predicted_demand": 105.12,
+      "baseline_demand": 109.15
+    },
+    {
+      "service_date": "2026-11-17",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM-03",
+      "item_name": "Samosa & Chutney (2pc)",
+      "actual_demand": 54.0,
+      "units_sold": 54,
+      "stockout_censored": false,
+      "predicted_demand": 70.1,
+      "baseline_demand": 72.93
+    },
+    {
+      "service_date": "2026-11-17",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM-04",
+      "item_name": "Curd Rice & Pickle",
+      "actual_demand": 86.0,
+      "units_sold": 86,
+      "stockout_censored": false,
+      "predicted_demand": 87.1,
+      "baseline_demand": 91.28
+    },
+    {
+      "service_date": "2026-11-17",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM-05",
+      "item_name": "Grilled Sandwich Combo",
+      "actual_demand": 59.0,
+      "units_sold": 59,
+      "stockout_censored": false,
+      "predicted_demand": 65.89,
+      "baseline_demand": 62.37
+    },
+    {
+      "service_date": "2026-11-17",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-01",
+      "item_name": "Masala Veg Thali",
+      "actual_demand": 29.0,
+      "units_sold": 29,
+      "stockout_censored": false,
+      "predicted_demand": 32.45,
+      "baseline_demand": 35.73
+    },
+    {
+      "service_date": "2026-11-17",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-02",
+      "item_name": "Paneer Biryani Bowl",
+      "actual_demand": 35.0,
+      "units_sold": 29,
+      "stockout_censored": true,
+      "predicted_demand": 28.06,
+      "baseline_demand": 27.45
+    },
+    {
+      "service_date": "2026-11-17",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-03",
+      "item_name": "Samosa & Chutney (2pc)",
+      "actual_demand": 139.0,
+      "units_sold": 139,
+      "stockout_censored": false,
+      "predicted_demand": 149.41,
+      "baseline_demand": 156.09
+    },
+    {
+      "service_date": "2026-11-17",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-04",
+      "item_name": "Curd Rice & Pickle",
+      "actual_demand": 20.0,
+      "units_sold": 20,
+      "stockout_censored": false,
+      "predicted_demand": 25.76,
+      "baseline_demand": 20.63
+    },
+    {
+      "service_date": "2026-11-17",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-05",
+      "item_name": "Grilled Sandwich Combo",
+      "actual_demand": 136.0,
+      "units_sold": 115,
+      "stockout_censored": true,
+      "predicted_demand": 105.12,
+      "baseline_demand": 111.91
+    },
+    {
+      "service_date": "2026-11-18",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM-01",
+      "item_name": "Masala Veg Thali",
+      "actual_demand": 143.0,
+      "units_sold": 143,
+      "stockout_censored": false,
+      "predicted_demand": 146.84,
+      "baseline_demand": 141.47
+    },
+    {
+      "service_date": "2026-11-18",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM-02",
+      "item_name": "Paneer Biryani Bowl",
+      "actual_demand": 97.0,
+      "units_sold": 97,
+      "stockout_censored": false,
+      "predicted_demand": 105.12,
+      "baseline_demand": 107.2
+    },
+    {
+      "service_date": "2026-11-18",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM-03",
+      "item_name": "Samosa & Chutney (2pc)",
+      "actual_demand": 78.0,
+      "units_sold": 78,
+      "stockout_censored": false,
+      "predicted_demand": 68.89,
+      "baseline_demand": 70.01
+    },
+    {
+      "service_date": "2026-11-18",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM-04",
+      "item_name": "Curd Rice & Pickle",
+      "actual_demand": 109.0,
+      "units_sold": 92,
+      "stockout_censored": true,
+      "predicted_demand": 87.98,
+      "baseline_demand": 92.74
+    },
+    {
+      "service_date": "2026-11-18",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM-05",
+      "item_name": "Grilled Sandwich Combo",
+      "actual_demand": 84.0,
+      "units_sold": 71,
+      "stockout_censored": true,
+      "predicted_demand": 67.04,
+      "baseline_demand": 62.86
+    },
+    {
+      "service_date": "2026-11-18",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-01",
+      "item_name": "Masala Veg Thali",
+      "actual_demand": 39.0,
+      "units_sold": 33,
+      "stockout_censored": true,
+      "predicted_demand": 35.66,
+      "baseline_demand": 35.73
+    },
+    {
+      "service_date": "2026-11-18",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-02",
+      "item_name": "Paneer Biryani Bowl",
+      "actual_demand": 30.0,
+      "units_sold": 25,
+      "stockout_censored": true,
+      "predicted_demand": 28.69,
+      "baseline_demand": 28.26
+    },
+    {
+      "service_date": "2026-11-18",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-03",
+      "item_name": "Samosa & Chutney (2pc)",
+      "actual_demand": 141.0,
+      "units_sold": 141,
+      "stockout_censored": false,
+      "predicted_demand": 151.36,
+      "baseline_demand": 154.14
+    },
+    {
+      "service_date": "2026-11-18",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-04",
+      "item_name": "Curd Rice & Pickle",
+      "actual_demand": 24.0,
+      "units_sold": 24,
+      "stockout_censored": false,
+      "predicted_demand": 25.76,
+      "baseline_demand": 19.65
+    },
+    {
+      "service_date": "2026-11-18",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM-05",
+      "item_name": "Grilled Sandwich Combo",
+      "actual_demand": 131.0,
+      "units_sold": 111,
+      "stockout_censored": true,
+      "predicted_demand": 106.14,
+      "baseline_demand": 115.32
+    }
+  ]
+}

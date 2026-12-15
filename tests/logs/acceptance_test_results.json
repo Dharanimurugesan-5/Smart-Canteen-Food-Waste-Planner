@@ -1,0 +1,41 @@
+{
+  "AT-01": {
+    "condition": "Popular item sells out early (prepared=100, sold=100, leftover=0)",
+    "observed_units_sold": 100,
+    "stockout_censored": true,
+    "estimated_unconstrained_demand": 118.0,
+    "passed": true
+  },
+  "AT-02": {
+    "condition": "Planned event on 2026-11-28 is cancelled",
+    "before_cancel": {
+      "event_flag": 1,
+      "predicted_demand": 122.51,
+      "recommended_qty": 125
+    },
+    "after_cancel": {
+      "event_flag": 0,
+      "predicted_demand": 80.2,
+      "recommended_qty": 81
+    },
+    "passed": true
+  },
+  "AT-03": {
+    "condition": "Shortage penalty increased from 20.0 to 180.0",
+    "low_penalty_balanced": {
+      "shortage_penalty": 20.0,
+      "recommended_qty": 75,
+      "expected_waste_cost": 87.36,
+      "expected_lost_sales_cost": 145.6,
+      "total_expected_cost": 232.96
+    },
+    "high_penalty_balanced": {
+      "shortage_penalty": 180.0,
+      "recommended_qty": 89,
+      "expected_waste_cost": 418.74,
+      "expected_lost_sales_cost": 210.6,
+      "total_expected_cost": 629.34
+    },
+    "passed": true
+  }
+}

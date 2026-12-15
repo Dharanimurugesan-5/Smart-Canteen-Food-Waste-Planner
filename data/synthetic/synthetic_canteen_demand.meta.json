@@ -1,0 +1,28 @@
+{
+  "data_origin": "SYNTHETIC",
+  "warning": "SYNTHETIC DATASET FOR DEVELOPMENT AND TESTING ONLY. Never present these rows as actual observed canteen data.",
+  "record_count": 490,
+  "date_range": [
+    "2026-10-01",
+    "2026-11-18"
+  ],
+  "seed": 42,
+  "closure_dates": [
+    "2026-10-14",
+    "2026-10-28"
+  ],
+  "event_dates": [
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-22",
+    "2026-11-02"
+  ],
+  "surprising_demand_date": "2026-10-29",
+  "items": [
+    "ITEM-01",
+    "ITEM-02",
+    "ITEM-03",
+    "ITEM-04",
+    "ITEM-05"
+  ]
+}

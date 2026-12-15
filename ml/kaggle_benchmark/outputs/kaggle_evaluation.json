@@ -1,0 +1,211 @@
+{
+  "data_origin": "KAGGLE_FOOD_DEMAND",
+  "is_synthetic": false,
+  "model_version": "ml05-kaggle-benchmark-v1.0",
+  "trained_at_utc": "2026-12-13T09:07:37.326336+00:00",
+  "elapsed_seconds": 69.64,
+  "dataset_summary": {
+    "total_joined_rows": 456548,
+    "unique_centers": 77,
+    "unique_meals": 51,
+    "week_range": [
+      1,
+      145
+    ],
+    "train_rows": 390907,
+    "test_rows": 65641,
+    "train_weeks": [
+      1,
+      125
+    ],
+    "test_weeks": [
+      126,
+      145
+    ]
+  },
+  "best_model_name": "HistGradientBoosting",
+  "evaluation_table": [
+    {
+      "model_name": "KaggleRollingBaseline",
+      "is_baseline": true,
+      "train_mae": 146.693,
+      "train_rmse": 407.96,
+      "train_r2": -0.0295,
+      "test_mae": 118.766,
+      "test_rmse": 289.757,
+      "test_r2": 0.3399,
+      "test_mape_pct": 75.91,
+      "fit_seconds": 0.12
+    },
+    {
+      "model_name": "RidgeRegression",
+      "is_baseline": false,
+      "train_mae": 106.93,
+      "train_rmse": 241.4,
+      "train_r2": 0.6395,
+      "test_mae": 91.559,
+      "test_rmse": 201.771,
+      "test_r2": 0.6799,
+      "test_mape_pct": 70.09,
+      "fit_seconds": 2.27
+    },
+    {
+      "model_name": "RandomForest",
+      "is_baseline": false,
+      "train_mae": 70.621,
+      "train_rmse": 139.013,
+      "train_r2": 0.8805,
+      "test_mae": 71.417,
+      "test_rmse": 162.675,
+      "test_r2": 0.7919,
+      "test_mape_pct": 53.68,
+      "fit_seconds": 45.6
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "is_baseline": false,
+      "train_mae": 73.094,
+      "train_rmse": 138.647,
+      "train_r2": 0.8811,
+      "test_mae": 69.802,
+      "test_rmse": 156.56,
+      "test_r2": 0.8073,
+      "test_mape_pct": 51.18,
+      "fit_seconds": 16.62
+    }
+  ],
+  "category_breakdown": [
+    {
+      "category": "Rice Bowl",
+      "test_samples": 4620,
+      "mae": 160.197,
+      "rmse": 314.209,
+      "r2": 0.7401,
+      "mean_actual_orders": 620.68,
+      "mean_predicted_orders": 570.69
+    },
+    {
+      "category": "Sandwich",
+      "test_samples": 4616,
+      "mae": 156.221,
+      "rmse": 377.002,
+      "r2": 0.6774,
+      "mean_actual_orders": 525.72,
+      "mean_predicted_orders": 451.78
+    },
+    {
+      "category": "Salad",
+      "test_samples": 4620,
+      "mae": 89.778,
+      "rmse": 135.531,
+      "r2": 0.5326,
+      "mean_actual_orders": 301.07,
+      "mean_predicted_orders": 309.75
+    },
+    {
+      "category": "Pizza",
+      "test_samples": 4616,
+      "mae": 84.369,
+      "rmse": 137.452,
+      "r2": 0.6016,
+      "mean_actual_orders": 258.62,
+      "mean_predicted_orders": 214.57
+    },
+    {
+      "category": "Beverages",
+      "test_samples": 17939,
+      "mae": 70.974,
+      "rmse": 114.165,
+      "r2": 0.8869,
+      "mean_actual_orders": 292.88,
+      "mean_predicted_orders": 286.22
+    },
+    {
+      "category": "Extras",
+      "test_samples": 1979,
+      "mae": 65.621,
+      "rmse": 88.134,
+      "r2": 0.8185,
+      "mean_actual_orders": 267.39,
+      "mean_predicted_orders": 269.26
+    },
+    {
+      "category": "Fish",
+      "test_samples": 2767,
+      "mae": 48.267,
+      "rmse": 72.384,
+      "r2": 0.5162,
+      "mean_actual_orders": 112.56,
+      "mean_predicted_orders": 125.28
+    },
+    {
+      "category": "Other Snacks",
+      "test_samples": 4185,
+      "mae": 47.772,
+      "rmse": 77.47,
+      "r2": 0.781,
+      "mean_actual_orders": 150.21,
+      "mean_predicted_orders": 154.27
+    },
+    {
+      "category": "Starters",
+      "test_samples": 4020,
+      "mae": 34.586,
+      "rmse": 47.334,
+      "r2": 0.7259,
+      "mean_actual_orders": 104.99,
+      "mean_predicted_orders": 111.54
+    },
+    {
+      "category": "Soup",
+      "test_samples": 1811,
+      "mae": 33.937,
+      "rmse": 44.853,
+      "r2": 0.6005,
+      "mean_actual_orders": 111.48,
+      "mean_predicted_orders": 114.0
+    },
+    {
+      "category": "Seafood",
+      "test_samples": 3503,
+      "mae": 32.828,
+      "rmse": 50.915,
+      "r2": 0.6407,
+      "mean_actual_orders": 70.09,
+      "mean_predicted_orders": 78.84
+    },
+    {
+      "category": "Desert",
+      "test_samples": 4255,
+      "mae": 29.732,
+      "rmse": 44.095,
+      "r2": 0.5448,
+      "mean_actual_orders": 76.53,
+      "mean_predicted_orders": 69.19
+    },
+    {
+      "category": "Pasta",
+      "test_samples": 3793,
+      "mae": 25.545,
+      "rmse": 35.232,
+      "r2": 0.4765,
+      "mean_actual_orders": 55.77,
+      "mean_predicted_orders": 55.45
+    },
+    {
+      "category": "Biryani",
+      "test_samples": 2917,
+      "mae": 14.054,
+      "rmse": 19.794,
+      "r2": 0.3234,
+      "mean_actual_orders": 32.27,
+      "mean_predicted_orders": 30.78
+    }
+  ],
+  "charts": [
+    "C:\\Users\\FC0156AU\\OneDrive\\Documents\\Smart-Canteen-Food-Waste-Planner\\ml\\kaggle_benchmark\\outputs\\01_kaggle_model_comparison.png",
+    "C:\\Users\\FC0156AU\\OneDrive\\Documents\\Smart-Canteen-Food-Waste-Planner\\ml\\kaggle_benchmark\\outputs\\02_kaggle_weekly_actual_vs_predicted.png",
+    "C:\\Users\\FC0156AU\\OneDrive\\Documents\\Smart-Canteen-Food-Waste-Planner\\ml\\kaggle_benchmark\\outputs\\03_kaggle_category_error_breakdown.png"
+  ],
+  "srs_limitations_note": "KAGGLE_FOOD_DEMAND validates real-world demand forecasting (num_orders) across 456,548 weekly rows, but lacks units_prepared, leftover_units, service_date, meal_slot, day_type, event_flag, perishability, and shelf_life_hours; therefore it is kept strictly separate from the canteen SQL DB."
+}

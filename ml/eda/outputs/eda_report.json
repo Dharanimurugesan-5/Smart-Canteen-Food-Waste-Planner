@@ -1,0 +1,213 @@
+{
+  "data_origin": "SYNTHETIC",
+  "total_rows": 490,
+  "open_service_rows": 470,
+  "missing_values": {
+    "service_date": 0,
+    "meal_slot": 0,
+    "item_id": 0,
+    "item_name": 0,
+    "category": 0,
+    "unit_cost": 0,
+    "selling_price": 0,
+    "price_band": 0,
+    "perishability": 0,
+    "shelf_life_hours": 0,
+    "event_flag": 0,
+    "day_type": 0,
+    "closure_flag": 0,
+    "units_prepared": 0,
+    "units_sold": 0,
+    "leftover_units": 0,
+    "other_disposal_units": 0,
+    "stockout_censored": 0,
+    "latent_demand_synthetic_only": 0,
+    "data_origin": 0,
+    "is_synthetic": 0,
+    "reconciliation_status": 0,
+    "reconciliation_diff": 0,
+    "estimated_unconstrained_demand": 0,
+    "waste_units": 0,
+    "waste_pct": 0,
+    "day_of_week": 0,
+    "is_weekend": 0,
+    "month": 0,
+    "week_of_year": 0,
+    "lag_1_demand": 0,
+    "rolling_3_mean_demand": 0,
+    "rolling_7_mean_demand": 0,
+    "rolling_7_std_demand": 0,
+    "service_date_str": 0
+  },
+  "summary_stats": {
+    "units_prepared": {
+      "count": 470.0,
+      "mean": 74.88,
+      "std": 46.4,
+      "min": 11.0,
+      "25%": 33.0,
+      "50%": 70.5,
+      "75%": 104.0,
+      "max": 202.0
+    },
+    "units_sold": {
+      "count": 470.0,
+      "mean": 67.74,
+      "std": 43.12,
+      "min": 6.0,
+      "25%": 29.0,
+      "50%": 62.0,
+      "75%": 94.75,
+      "max": 193.0
+    },
+    "leftover_units": {
+      "count": 470.0,
+      "mean": 7.11,
+      "std": 9.59,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 4.0,
+      "75%": 10.0,
+      "max": 60.0
+    },
+    "waste_pct": {
+      "count": 470.0,
+      "mean": 9.96,
+      "std": 10.78,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 7.59,
+      "75%": 17.18,
+      "max": 50.0
+    }
+  },
+  "outliers_units_sold": {
+    "q1": 29.0,
+    "q3": 94.75,
+    "iqr": 65.75,
+    "lower_bound": -69.62,
+    "upper_bound": 193.38,
+    "outlier_count": 0,
+    "outlier_values_sample": []
+  },
+  "outliers_leftover_units": {
+    "q1": 0.0,
+    "q3": 10.0,
+    "iqr": 10.0,
+    "lower_bound": -15.0,
+    "upper_bound": 25.0,
+    "outlier_count": 24,
+    "outlier_values_sample": [
+      41,
+      36,
+      39,
+      43,
+      30,
+      29,
+      48,
+      35,
+      29,
+      36
+    ]
+  },
+  "day_type_seasonality": {
+    "Exam": {
+      "units_prepared": 99.1,
+      "units_sold": 90.82,
+      "leftover_units": 8.2
+    },
+    "Weekday": {
+      "units_prepared": 84.2,
+      "units_sold": 76.15,
+      "leftover_units": 8.03
+    },
+    "Weekend": {
+      "units_prepared": 47.59,
+      "units_sold": 42.68,
+      "leftover_units": 4.89
+    }
+  },
+  "meal_slot_seasonality": {
+    "Lunch": {
+      "units_prepared": 86.11,
+      "units_sold": 78.42,
+      "leftover_units": 7.67
+    },
+    "Snacks": {
+      "units_prepared": 63.64,
+      "units_sold": 57.06,
+      "leftover_units": 6.55
+    }
+  },
+  "event_impact": {
+    "0": {
+      "units_prepared": 72.89,
+      "units_sold": 65.33,
+      "leftover_units": 7.53
+    },
+    "1": {
+      "units_prepared": 96.2,
+      "units_sold": 93.62,
+      "leftover_units": 2.58
+    }
+  },
+  "item_summary": [
+    {
+      "item_id": "ITEM-01",
+      "item_name": "Masala Veg Thali",
+      "total_prepared": 7316,
+      "total_sold": 6768,
+      "total_leftover": 544,
+      "avg_waste_pct": 8.34,
+      "censored_services": 42
+    },
+    {
+      "item_id": "ITEM-02",
+      "item_name": "Paneer Biryani Bowl",
+      "total_prepared": 5506,
+      "total_sold": 5035,
+      "total_leftover": 471,
+      "avg_waste_pct": 8.96,
+      "censored_services": 38
+    },
+    {
+      "item_id": "ITEM-03",
+      "item_name": "Samosa & Chutney (2pc)",
+      "total_prepared": 10039,
+      "total_sold": 9068,
+      "total_leftover": 963,
+      "avg_waste_pct": 9.72,
+      "censored_services": 32
+    },
+    {
+      "item_id": "ITEM-04",
+      "item_name": "Curd Rice & Pickle",
+      "total_prepared": 4814,
+      "total_sold": 4267,
+      "total_leftover": 547,
+      "avg_waste_pct": 12.08,
+      "censored_services": 28
+    },
+    {
+      "item_id": "ITEM-05",
+      "item_name": "Grilled Sandwich Combo",
+      "total_prepared": 7517,
+      "total_sold": 6699,
+      "total_leftover": 818,
+      "avg_waste_pct": 10.7,
+      "censored_services": 29
+    }
+  ],
+  "reconciliation_counts": {
+    "MATCHED": 486,
+    "DOCUMENTED_DISPOSAL": 2,
+    "MISMATCH": 2
+  },
+  "stockout_censored_count": 169,
+  "generated_charts": [
+    "C:\\Users\\FC0156AU\\OneDrive\\Documents\\Smart-Canteen-Food-Waste-Planner\\ml\\eda\\outputs\\01_daily_demand_trend_and_events.png",
+    "C:\\Users\\FC0156AU\\OneDrive\\Documents\\Smart-Canteen-Food-Waste-Planner\\ml\\eda\\outputs\\02_item_waste_and_stockout_rate.png",
+    "C:\\Users\\FC0156AU\\OneDrive\\Documents\\Smart-Canteen-Food-Waste-Planner\\ml\\eda\\outputs\\03_seasonality_daytype_mealslot.png",
+    "C:\\Users\\FC0156AU\\OneDrive\\Documents\\Smart-Canteen-Food-Waste-Planner\\ml\\eda\\outputs\\04_outliers_and_reconciliation.png"
+  ]
+}

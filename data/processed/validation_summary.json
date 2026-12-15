@@ -1,0 +1,20 @@
+{
+  "total_records": 490,
+  "open_service_records": 470,
+  "closure_records": 20,
+  "data_origins": {
+    "SYNTHETIC": 490
+  },
+  "date_range": [
+    "2026-10-01",
+    "2026-11-18"
+  ],
+  "unique_items": 5,
+  "reconciliation_counts": {
+    "MATCHED": 486,
+    "DOCUMENTED_DISPOSAL": 2,
+    "MISMATCH": 2
+  },
+  "stockout_censored_records": 169,
+  "missing_values_after_cleaning": {}
+}

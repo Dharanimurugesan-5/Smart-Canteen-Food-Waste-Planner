@@ -1,0 +1,491 @@
+service_date,meal_slot,item_id,item_name,category,unit_cost,selling_price,price_band,perishability,shelf_life_hours,event_flag,day_type,closure_flag,units_prepared,units_sold,leftover_units,other_disposal_units,stockout_censored,latent_demand_synthetic_only,data_origin,is_synthetic
+2026-10-01,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,123,119,4,0,False,119,SYNTHETIC,True
+2026-10-01,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,32,31,1,0,False,31,SYNTHETIC,True
+2026-10-01,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,108,67,41,0,False,67,SYNTHETIC,True
+2026-10-01,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,26,22,4,0,False,22,SYNTHETIC,True
+2026-10-01,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,70,65,5,0,False,65,SYNTHETIC,True
+2026-10-01,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,158,144,14,0,False,144,SYNTHETIC,True
+2026-10-01,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,90,77,13,0,False,77,SYNTHETIC,True
+2026-10-01,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,18,18,0,0,True,19,SYNTHETIC,True
+2026-10-01,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,52,52,0,0,True,56,SYNTHETIC,True
+2026-10-01,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,104,102,2,0,False,102,SYNTHETIC,True
+2026-10-02,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,121,113,8,0,False,113,SYNTHETIC,True
+2026-10-02,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,34,32,2,0,False,32,SYNTHETIC,True
+2026-10-02,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,88,84,4,0,False,84,SYNTHETIC,True
+2026-10-02,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,21,21,0,0,True,24,SYNTHETIC,True
+2026-10-02,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,75,68,7,0,False,68,SYNTHETIC,True
+2026-10-02,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,161,161,0,0,True,164,SYNTHETIC,True
+2026-10-02,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,80,72,8,0,False,72,SYNTHETIC,True
+2026-10-02,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,18,18,0,0,True,20,SYNTHETIC,True
+2026-10-02,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,59,53,6,0,False,53,SYNTHETIC,True
+2026-10-02,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,105,83,22,0,False,83,SYNTHETIC,True
+2026-10-03,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,80,73,7,0,False,73,SYNTHETIC,True
+2026-10-03,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,17,13,4,0,False,13,SYNTHETIC,True
+2026-10-03,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,61,47,14,0,False,47,SYNTHETIC,True
+2026-10-03,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,13,13,0,0,True,13,SYNTHETIC,True
+2026-10-03,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,37,37,0,0,True,42,SYNTHETIC,True
+2026-10-03,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,72,72,0,0,True,82,SYNTHETIC,True
+2026-10-03,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,51,46,5,0,False,46,SYNTHETIC,True
+2026-10-03,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,12,6,6,0,False,6,SYNTHETIC,True
+2026-10-03,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,35,30,5,0,False,30,SYNTHETIC,True
+2026-10-03,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,52,52,0,0,True,52,SYNTHETIC,True
+2026-10-04,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,73,60,13,0,False,60,SYNTHETIC,True
+2026-10-04,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,19,11,8,0,False,11,SYNTHETIC,True
+2026-10-04,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,57,53,4,0,False,53,SYNTHETIC,True
+2026-10-04,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,13,13,0,0,True,15,SYNTHETIC,True
+2026-10-04,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,41,37,4,0,False,37,SYNTHETIC,True
+2026-10-04,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,81,81,0,0,True,84,SYNTHETIC,True
+2026-10-04,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,45,38,7,0,False,38,SYNTHETIC,True
+2026-10-04,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,11,8,3,0,False,8,SYNTHETIC,True
+2026-10-04,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,36,32,4,0,False,32,SYNTHETIC,True
+2026-10-04,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,63,51,12,0,False,51,SYNTHETIC,True
+2026-10-05,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,124,124,0,0,True,126,SYNTHETIC,True
+2026-10-05,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,28,28,0,0,True,30,SYNTHETIC,True
+2026-10-05,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,86,86,0,0,True,86,SYNTHETIC,True
+2026-10-05,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,24,19,5,0,False,19,SYNTHETIC,True
+2026-10-05,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,72,62,10,0,False,62,SYNTHETIC,True
+2026-10-05,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,152,140,12,0,False,140,SYNTHETIC,True
+2026-10-05,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,81,81,0,0,True,83,SYNTHETIC,True
+2026-10-05,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,21,17,4,0,False,17,SYNTHETIC,True
+2026-10-05,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,53,44,9,0,False,44,SYNTHETIC,True
+2026-10-05,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,115,79,36,0,False,79,SYNTHETIC,True
+2026-10-06,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,135,123,12,0,False,123,SYNTHETIC,True
+2026-10-06,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,35,27,8,0,False,27,SYNTHETIC,True
+2026-10-06,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,104,86,18,0,False,86,SYNTHETIC,True
+2026-10-06,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,23,20,3,0,False,20,SYNTHETIC,True
+2026-10-06,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,80,59,21,0,False,59,SYNTHETIC,True
+2026-10-06,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,133,133,0,0,True,146,SYNTHETIC,True
+2026-10-06,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,86,82,4,0,False,82,SYNTHETIC,True
+2026-10-06,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,22,17,5,0,False,17,SYNTHETIC,True
+2026-10-06,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,64,56,8,0,False,56,SYNTHETIC,True
+2026-10-06,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,106,96,10,0,False,96,SYNTHETIC,True
+2026-10-07,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,134,134,0,0,True,140,SYNTHETIC,True
+2026-10-07,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,31,25,6,0,False,25,SYNTHETIC,True
+2026-10-07,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,98,92,6,0,False,92,SYNTHETIC,True
+2026-10-07,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,22,22,0,0,True,25,SYNTHETIC,True
+2026-10-07,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,74,74,0,0,True,78,SYNTHETIC,True
+2026-10-07,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,162,123,39,0,False,123,SYNTHETIC,True
+2026-10-07,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,81,74,7,0,False,74,SYNTHETIC,True
+2026-10-07,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,17,17,0,0,True,20,SYNTHETIC,True
+2026-10-07,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,60,46,14,0,False,46,SYNTHETIC,True
+2026-10-07,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,91,91,0,0,True,98,SYNTHETIC,True
+2026-10-08,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,1,Weekday,False,149,149,0,0,True,193,SYNTHETIC,True
+2026-10-08,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,1,Weekday,False,37,37,0,0,True,40,SYNTHETIC,True
+2026-10-08,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,1,Weekday,False,107,89,18,0,False,89,SYNTHETIC,True
+2026-10-08,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,1,Weekday,False,29,27,2,0,False,27,SYNTHETIC,True
+2026-10-08,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,1,Weekday,False,73,73,0,0,True,82,SYNTHETIC,True
+2026-10-08,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,1,Weekday,False,187,187,0,0,True,199,SYNTHETIC,True
+2026-10-08,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,1,Weekday,False,100,100,0,0,True,101,SYNTHETIC,True
+2026-10-08,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,1,Weekday,False,25,19,6,0,False,19,SYNTHETIC,True
+2026-10-08,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,1,Weekday,False,75,73,2,0,False,73,SYNTHETIC,True
+2026-10-08,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,1,Weekday,False,107,107,0,0,True,127,SYNTHETIC,True
+2026-10-09,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,1,Weekday,False,139,139,0,0,True,147,SYNTHETIC,True
+2026-10-09,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,1,Weekday,False,37,34,3,0,False,34,SYNTHETIC,True
+2026-10-09,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,1,Weekday,False,125,125,0,0,True,150,SYNTHETIC,True
+2026-10-09,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,1,Weekday,False,27,27,0,0,True,33,SYNTHETIC,True
+2026-10-09,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,1,Weekday,False,80,80,0,0,True,98,SYNTHETIC,True
+2026-10-09,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,1,Weekday,False,158,158,0,0,True,174,SYNTHETIC,True
+2026-10-09,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,1,Weekday,False,90,90,0,0,True,95,SYNTHETIC,True
+2026-10-09,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,1,Weekday,False,23,23,0,0,True,23,SYNTHETIC,True
+2026-10-09,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,1,Weekday,False,78,62,16,0,False,62,SYNTHETIC,True
+2026-10-09,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,1,Weekday,False,133,133,0,0,True,149,SYNTHETIC,True
+2026-10-10,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,76,68,8,0,False,68,SYNTHETIC,True
+2026-10-10,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,20,20,0,0,True,21,SYNTHETIC,True
+2026-10-10,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,56,50,6,0,False,50,SYNTHETIC,True
+2026-10-10,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,15,15,0,0,True,15,SYNTHETIC,True
+2026-10-10,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,48,40,8,0,False,40,SYNTHETIC,True
+2026-10-10,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,76,65,11,0,False,65,SYNTHETIC,True
+2026-10-10,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,45,45,0,0,True,55,SYNTHETIC,True
+2026-10-10,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,12,10,2,0,False,10,SYNTHETIC,True
+2026-10-10,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,34,28,6,0,False,28,SYNTHETIC,True
+2026-10-10,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,68,60,8,0,False,60,SYNTHETIC,True
+2026-10-11,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,68,68,0,0,True,69,SYNTHETIC,True
+2026-10-11,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,17,17,0,0,True,18,SYNTHETIC,True
+2026-10-11,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,61,54,7,0,False,54,SYNTHETIC,True
+2026-10-11,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,14,7,7,0,False,7,SYNTHETIC,True
+2026-10-11,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,44,35,9,0,False,35,SYNTHETIC,True
+2026-10-11,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,93,70,23,0,False,70,SYNTHETIC,True
+2026-10-11,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,53,51,2,0,False,51,SYNTHETIC,True
+2026-10-11,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,11,11,0,0,True,11,SYNTHETIC,True
+2026-10-11,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,35,34,1,0,False,34,SYNTHETIC,True
+2026-10-11,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,60,53,7,0,False,53,SYNTHETIC,True
+2026-10-12,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,147,128,17,2,False,128,SYNTHETIC,True
+2026-10-12,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,36,29,7,0,False,29,SYNTHETIC,True
+2026-10-12,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,102,89,13,0,False,89,SYNTHETIC,True
+2026-10-12,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,22,22,0,0,True,23,SYNTHETIC,True
+2026-10-12,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,72,69,3,0,False,69,SYNTHETIC,True
+2026-10-12,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,152,152,0,0,True,177,SYNTHETIC,True
+2026-10-12,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,94,71,23,0,False,71,SYNTHETIC,True
+2026-10-12,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,22,14,8,0,False,14,SYNTHETIC,True
+2026-10-12,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,55,55,0,0,True,59,SYNTHETIC,True
+2026-10-12,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,113,88,25,0,False,88,SYNTHETIC,True
+2026-10-13,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,132,89,43,0,False,89,SYNTHETIC,True
+2026-10-13,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,35,26,9,0,False,26,SYNTHETIC,True
+2026-10-13,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,98,98,0,0,True,117,SYNTHETIC,True
+2026-10-13,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,26,20,6,0,False,20,SYNTHETIC,True
+2026-10-13,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,73,54,19,0,False,54,SYNTHETIC,True
+2026-10-13,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,138,138,0,0,True,171,SYNTHETIC,True
+2026-10-13,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,94,69,25,0,False,69,SYNTHETIC,True
+2026-10-13,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,18,18,0,0,True,28,SYNTHETIC,True
+2026-10-13,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,56,54,2,0,False,54,SYNTHETIC,True
+2026-10-13,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,100,100,0,0,True,116,SYNTHETIC,True
+2026-10-14,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-14,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-14,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-14,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-14,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-14,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-14,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-14,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-14,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-14,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-15,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,148,118,30,0,False,118,SYNTHETIC,True
+2026-10-15,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,30,30,0,0,True,31,SYNTHETIC,True
+2026-10-15,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,91,91,0,0,True,91,SYNTHETIC,True
+2026-10-15,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,22,22,0,0,True,23,SYNTHETIC,True
+2026-10-15,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,66,66,0,0,True,71,SYNTHETIC,True
+2026-10-15,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,157,145,12,0,False,145,SYNTHETIC,True
+2026-10-15,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,83,82,1,0,False,82,SYNTHETIC,True
+2026-10-15,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,23,19,4,0,False,19,SYNTHETIC,True
+2026-10-15,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,54,52,2,0,False,52,SYNTHETIC,True
+2026-10-15,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,99,96,3,0,False,96,SYNTHETIC,True
+2026-10-16,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,130,130,0,0,True,145,SYNTHETIC,True
+2026-10-16,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,31,27,4,0,False,27,SYNTHETIC,True
+2026-10-16,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,91,91,0,0,True,96,SYNTHETIC,True
+2026-10-16,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,22,22,0,0,True,27,SYNTHETIC,True
+2026-10-16,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,67,67,0,0,True,73,SYNTHETIC,True
+2026-10-16,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,167,153,14,0,False,153,SYNTHETIC,True
+2026-10-16,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,95,70,25,0,False,70,SYNTHETIC,True
+2026-10-16,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,22,20,2,0,False,20,SYNTHETIC,True
+2026-10-16,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,56,55,1,0,False,55,SYNTHETIC,True
+2026-10-16,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,107,95,12,0,False,95,SYNTHETIC,True
+2026-10-17,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,77,77,0,0,True,84,SYNTHETIC,True
+2026-10-17,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,20,17,3,0,False,17,SYNTHETIC,True
+2026-10-17,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,53,53,0,0,True,56,SYNTHETIC,True
+2026-10-17,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,14,8,6,0,False,8,SYNTHETIC,True
+2026-10-17,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,42,42,0,0,True,48,SYNTHETIC,True
+2026-10-17,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,83,83,0,0,True,89,SYNTHETIC,True
+2026-10-17,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,54,47,7,0,False,47,SYNTHETIC,True
+2026-10-17,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,14,10,4,0,False,10,SYNTHETIC,True
+2026-10-17,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,36,36,0,0,True,36,SYNTHETIC,True
+2026-10-17,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,62,62,0,0,True,65,SYNTHETIC,True
+2026-10-18,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,81,81,0,0,True,86,SYNTHETIC,True
+2026-10-18,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,19,19,0,0,True,20,SYNTHETIC,True
+2026-10-18,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,56,55,1,0,False,55,SYNTHETIC,True
+2026-10-18,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,14,14,0,0,True,17,SYNTHETIC,True
+2026-10-18,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,48,44,4,0,False,44,SYNTHETIC,True
+2026-10-18,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,91,81,10,0,False,81,SYNTHETIC,True
+2026-10-18,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,55,51,4,0,False,51,SYNTHETIC,True
+2026-10-18,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,14,13,1,0,False,13,SYNTHETIC,True
+2026-10-18,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,41,33,8,0,False,33,SYNTHETIC,True
+2026-10-18,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,64,53,11,0,False,53,SYNTHETIC,True
+2026-10-19,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Exam,False,171,157,14,0,False,157,SYNTHETIC,True
+2026-10-19,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Exam,False,36,31,5,0,False,31,SYNTHETIC,True
+2026-10-19,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Exam,False,108,95,13,0,False,95,SYNTHETIC,True
+2026-10-19,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Exam,False,31,29,2,0,False,29,SYNTHETIC,True
+2026-10-19,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Exam,False,89,88,1,0,False,88,SYNTHETIC,True
+2026-10-19,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Exam,False,192,170,22,0,False,170,SYNTHETIC,True
+2026-10-19,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Exam,False,105,101,4,0,False,101,SYNTHETIC,True
+2026-10-19,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Exam,False,28,17,11,0,False,17,SYNTHETIC,True
+2026-10-19,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Exam,False,67,67,0,0,True,73,SYNTHETIC,True
+2026-10-19,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Exam,False,132,132,0,0,True,137,SYNTHETIC,True
+2026-10-20,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Exam,False,171,161,10,0,False,161,SYNTHETIC,True
+2026-10-20,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Exam,False,37,37,0,0,True,39,SYNTHETIC,True
+2026-10-20,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Exam,False,131,115,16,0,False,115,SYNTHETIC,True
+2026-10-20,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Exam,False,29,29,0,0,True,29,SYNTHETIC,True
+2026-10-20,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Exam,False,81,81,0,0,True,81,SYNTHETIC,True
+2026-10-20,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Exam,False,202,173,29,0,False,173,SYNTHETIC,True
+2026-10-20,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Exam,False,102,84,18,0,False,84,SYNTHETIC,True
+2026-10-20,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Exam,False,25,25,0,0,True,27,SYNTHETIC,True
+2026-10-20,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Exam,False,80,62,18,0,False,62,SYNTHETIC,True
+2026-10-20,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Exam,False,123,123,0,0,True,129,SYNTHETIC,True
+2026-10-21,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Exam,False,169,169,0,0,True,170,SYNTHETIC,True
+2026-10-21,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Exam,False,35,35,0,0,True,39,SYNTHETIC,True
+2026-10-21,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Exam,False,127,127,0,0,True,143,SYNTHETIC,True
+2026-10-21,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Exam,False,31,21,10,0,False,21,SYNTHETIC,True
+2026-10-21,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Exam,False,78,78,0,0,True,78,SYNTHETIC,True
+2026-10-21,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Exam,False,201,192,5,0,False,192,SYNTHETIC,True
+2026-10-21,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Exam,False,104,82,22,0,False,82,SYNTHETIC,True
+2026-10-21,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Exam,False,24,21,3,0,False,21,SYNTHETIC,True
+2026-10-21,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Exam,False,81,73,8,0,False,73,SYNTHETIC,True
+2026-10-21,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Exam,False,145,97,48,0,False,97,SYNTHETIC,True
+2026-10-22,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,1,Exam,False,175,175,0,0,True,195,SYNTHETIC,True
+2026-10-22,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,1,Exam,False,40,40,0,0,True,50,SYNTHETIC,True
+2026-10-22,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,1,Exam,False,126,126,0,0,True,151,SYNTHETIC,True
+2026-10-22,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,1,Exam,False,31,31,0,0,True,38,SYNTHETIC,True
+2026-10-22,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,1,Exam,False,95,95,0,0,True,100,SYNTHETIC,True
+2026-10-22,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,1,Exam,False,193,193,0,0,True,225,SYNTHETIC,True
+2026-10-22,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,1,Exam,False,128,122,6,0,False,122,SYNTHETIC,True
+2026-10-22,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,1,Exam,False,25,25,0,0,True,29,SYNTHETIC,True
+2026-10-22,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,1,Exam,False,90,90,0,0,True,100,SYNTHETIC,True
+2026-10-22,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,1,Exam,False,138,131,7,0,False,131,SYNTHETIC,True
+2026-10-23,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Exam,False,141,106,35,0,False,106,SYNTHETIC,True
+2026-10-23,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Exam,False,44,39,5,0,False,39,SYNTHETIC,True
+2026-10-23,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Exam,False,130,116,14,0,False,116,SYNTHETIC,True
+2026-10-23,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Exam,False,27,27,0,0,True,33,SYNTHETIC,True
+2026-10-23,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Exam,False,82,76,6,0,False,76,SYNTHETIC,True
+2026-10-23,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Exam,False,194,165,29,0,False,165,SYNTHETIC,True
+2026-10-23,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Exam,False,117,99,18,0,False,99,SYNTHETIC,True
+2026-10-23,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Exam,False,27,21,6,0,False,21,SYNTHETIC,True
+2026-10-23,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Exam,False,71,62,9,0,False,62,SYNTHETIC,True
+2026-10-23,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Exam,False,146,130,16,0,False,130,SYNTHETIC,True
+2026-10-24,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,70,61,9,0,False,61,SYNTHETIC,True
+2026-10-24,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,17,15,2,0,False,15,SYNTHETIC,True
+2026-10-24,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,64,55,9,0,False,55,SYNTHETIC,True
+2026-10-24,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,13,13,0,0,True,17,SYNTHETIC,True
+2026-10-24,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,51,39,12,0,False,39,SYNTHETIC,True
+2026-10-24,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,97,76,21,0,False,76,SYNTHETIC,True
+2026-10-24,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,54,47,7,0,False,47,SYNTHETIC,True
+2026-10-24,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,14,12,2,0,False,12,SYNTHETIC,True
+2026-10-24,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,38,33,5,0,False,33,SYNTHETIC,True
+2026-10-24,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,66,66,0,0,True,66,SYNTHETIC,True
+2026-10-25,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,74,72,0,2,True,83,SYNTHETIC,True
+2026-10-25,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,19,17,2,0,False,17,SYNTHETIC,True
+2026-10-25,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,55,55,0,0,True,69,SYNTHETIC,True
+2026-10-25,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,14,14,0,0,True,14,SYNTHETIC,True
+2026-10-25,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,44,44,0,0,True,47,SYNTHETIC,True
+2026-10-25,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,93,86,7,0,False,86,SYNTHETIC,True
+2026-10-25,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,51,50,1,0,False,50,SYNTHETIC,True
+2026-10-25,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,13,7,6,0,False,7,SYNTHETIC,True
+2026-10-25,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,33,30,3,0,False,30,SYNTHETIC,True
+2026-10-25,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,63,56,7,0,False,56,SYNTHETIC,True
+2026-10-26,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,141,141,0,0,True,143,SYNTHETIC,True
+2026-10-26,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,35,32,3,0,False,32,SYNTHETIC,True
+2026-10-26,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,110,93,17,0,False,93,SYNTHETIC,True
+2026-10-26,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,28,26,2,0,False,26,SYNTHETIC,True
+2026-10-26,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,76,76,0,0,True,81,SYNTHETIC,True
+2026-10-26,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,150,143,7,0,False,143,SYNTHETIC,True
+2026-10-26,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,97,86,11,0,False,86,SYNTHETIC,True
+2026-10-26,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,24,20,4,0,False,20,SYNTHETIC,True
+2026-10-26,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,65,59,6,0,False,59,SYNTHETIC,True
+2026-10-26,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,105,92,13,0,False,92,SYNTHETIC,True
+2026-10-27,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,138,114,24,0,False,114,SYNTHETIC,True
+2026-10-27,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,30,30,0,0,True,33,SYNTHETIC,True
+2026-10-27,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,93,93,0,0,True,110,SYNTHETIC,True
+2026-10-27,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,25,23,2,0,False,23,SYNTHETIC,True
+2026-10-27,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,74,69,5,0,False,69,SYNTHETIC,True
+2026-10-27,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,136,112,24,0,False,112,SYNTHETIC,True
+2026-10-27,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,100,64,36,0,False,64,SYNTHETIC,True
+2026-10-27,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,20,20,0,0,True,24,SYNTHETIC,True
+2026-10-27,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,58,54,4,0,False,54,SYNTHETIC,True
+2026-10-27,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,125,65,60,0,False,65,SYNTHETIC,True
+2026-10-28,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-28,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-28,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-28,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-28,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-28,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-28,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-28,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-28,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-28,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Holiday,True,0,0,0,0,False,0,SYNTHETIC,True
+2026-10-29,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,150,150,0,0,True,244,SYNTHETIC,True
+2026-10-29,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,36,36,0,0,True,43,SYNTHETIC,True
+2026-10-29,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,103,103,0,0,True,118,SYNTHETIC,True
+2026-10-29,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,23,23,0,0,True,37,SYNTHETIC,True
+2026-10-29,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,79,79,0,0,True,117,SYNTHETIC,True
+2026-10-29,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,143,143,0,0,True,231,SYNTHETIC,True
+2026-10-29,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,105,105,0,0,True,139,SYNTHETIC,True
+2026-10-29,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,24,24,0,0,True,26,SYNTHETIC,True
+2026-10-29,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,59,59,0,0,True,103,SYNTHETIC,True
+2026-10-29,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,108,108,0,0,True,177,SYNTHETIC,True
+2026-10-30,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,150,150,0,0,True,151,SYNTHETIC,True
+2026-10-30,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,34,32,2,0,False,32,SYNTHETIC,True
+2026-10-30,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,98,94,4,0,False,94,SYNTHETIC,True
+2026-10-30,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,23,23,0,0,True,23,SYNTHETIC,True
+2026-10-30,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,75,59,16,0,False,59,SYNTHETIC,True
+2026-10-30,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,166,136,26,0,False,136,SYNTHETIC,True
+2026-10-30,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,82,60,22,0,False,60,SYNTHETIC,True
+2026-10-30,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,24,15,9,0,False,15,SYNTHETIC,True
+2026-10-30,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,68,62,6,0,False,62,SYNTHETIC,True
+2026-10-30,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,120,100,20,0,False,100,SYNTHETIC,True
+2026-10-31,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,78,77,1,0,False,77,SYNTHETIC,True
+2026-10-31,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,19,19,0,0,True,20,SYNTHETIC,True
+2026-10-31,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,62,60,2,0,False,60,SYNTHETIC,True
+2026-10-31,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,17,15,2,0,False,15,SYNTHETIC,True
+2026-10-31,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,51,42,9,0,False,42,SYNTHETIC,True
+2026-10-31,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,101,77,24,0,False,77,SYNTHETIC,True
+2026-10-31,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,54,42,12,0,False,42,SYNTHETIC,True
+2026-10-31,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,11,10,1,0,False,10,SYNTHETIC,True
+2026-10-31,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,43,35,8,0,False,35,SYNTHETIC,True
+2026-10-31,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,59,59,0,0,True,60,SYNTHETIC,True
+2026-11-01,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,75,75,0,0,True,83,SYNTHETIC,True
+2026-11-01,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,22,18,4,0,False,18,SYNTHETIC,True
+2026-11-01,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,59,59,0,0,True,61,SYNTHETIC,True
+2026-11-01,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,14,10,4,0,False,10,SYNTHETIC,True
+2026-11-01,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,49,44,5,0,False,44,SYNTHETIC,True
+2026-11-01,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,105,87,18,0,False,87,SYNTHETIC,True
+2026-11-01,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,54,54,0,0,True,57,SYNTHETIC,True
+2026-11-01,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,14,11,3,0,False,11,SYNTHETIC,True
+2026-11-01,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,43,25,18,0,False,25,SYNTHETIC,True
+2026-11-01,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,72,58,14,0,False,58,SYNTHETIC,True
+2026-11-02,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,1,Weekday,False,175,175,0,0,True,186,SYNTHETIC,True
+2026-11-02,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,1,Weekday,False,41,36,5,0,False,36,SYNTHETIC,True
+2026-11-02,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,1,Weekday,False,142,135,7,0,False,135,SYNTHETIC,True
+2026-11-02,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,1,Weekday,False,30,28,2,0,False,28,SYNTHETIC,True
+2026-11-02,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,1,Weekday,False,99,99,0,0,True,118,SYNTHETIC,True
+2026-11-02,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,1,Weekday,False,166,166,0,0,True,184,SYNTHETIC,True
+2026-11-02,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,1,Weekday,False,117,96,21,0,False,96,SYNTHETIC,True
+2026-11-02,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,1,Weekday,False,29,25,4,0,False,25,SYNTHETIC,True
+2026-11-02,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,1,Weekday,False,87,83,4,0,False,83,SYNTHETIC,True
+2026-11-02,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,1,Weekday,False,142,142,0,0,True,145,SYNTHETIC,True
+2026-11-03,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,144,144,0,0,True,150,SYNTHETIC,True
+2026-11-03,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,39,29,10,0,False,29,SYNTHETIC,True
+2026-11-03,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,95,95,0,0,True,109,SYNTHETIC,True
+2026-11-03,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,24,20,4,0,False,20,SYNTHETIC,True
+2026-11-03,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,84,64,20,0,False,64,SYNTHETIC,True
+2026-11-03,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,172,122,50,0,False,122,SYNTHETIC,True
+2026-11-03,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,100,78,22,0,False,78,SYNTHETIC,True
+2026-11-03,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,19,19,0,0,True,23,SYNTHETIC,True
+2026-11-03,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,69,57,12,0,False,57,SYNTHETIC,True
+2026-11-03,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,98,98,0,0,True,99,SYNTHETIC,True
+2026-11-04,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,149,135,14,0,False,135,SYNTHETIC,True
+2026-11-04,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,34,34,0,0,True,34,SYNTHETIC,True
+2026-11-04,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,114,95,19,0,False,95,SYNTHETIC,True
+2026-11-04,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,30,22,8,0,False,22,SYNTHETIC,True
+2026-11-04,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,88,88,0,0,True,88,SYNTHETIC,True
+2026-11-04,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,165,140,25,0,False,140,SYNTHETIC,True
+2026-11-04,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,88,83,5,0,False,83,SYNTHETIC,True
+2026-11-04,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,20,20,0,0,True,20,SYNTHETIC,True
+2026-11-04,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,64,64,0,0,True,66,SYNTHETIC,True
+2026-11-04,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,124,86,38,0,False,86,SYNTHETIC,True
+2026-11-05,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,135,135,0,0,True,163,SYNTHETIC,True
+2026-11-05,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,31,31,0,0,True,31,SYNTHETIC,True
+2026-11-05,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,124,108,16,0,False,108,SYNTHETIC,True
+2026-11-05,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,28,21,7,0,False,21,SYNTHETIC,True
+2026-11-05,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,90,76,14,0,False,76,SYNTHETIC,True
+2026-11-05,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,145,145,0,0,True,181,SYNTHETIC,True
+2026-11-05,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,83,83,0,0,True,104,SYNTHETIC,True
+2026-11-05,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,19,19,0,0,True,22,SYNTHETIC,True
+2026-11-05,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,70,55,15,0,False,55,SYNTHETIC,True
+2026-11-05,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,112,112,0,0,True,120,SYNTHETIC,True
+2026-11-06,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,153,105,48,0,False,105,SYNTHETIC,True
+2026-11-06,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,33,29,4,0,False,29,SYNTHETIC,True
+2026-11-06,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,102,100,2,0,False,100,SYNTHETIC,True
+2026-11-06,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,31,20,11,0,False,20,SYNTHETIC,True
+2026-11-06,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,86,70,16,0,False,70,SYNTHETIC,True
+2026-11-06,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,169,163,6,0,False,163,SYNTHETIC,True
+2026-11-06,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,88,79,9,0,False,79,SYNTHETIC,True
+2026-11-06,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,20,20,0,0,True,23,SYNTHETIC,True
+2026-11-06,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,68,68,0,0,True,79,SYNTHETIC,True
+2026-11-06,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,124,110,14,0,False,110,SYNTHETIC,True
+2026-11-07,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,83,83,0,0,True,84,SYNTHETIC,True
+2026-11-07,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,21,21,0,0,True,22,SYNTHETIC,True
+2026-11-07,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,58,56,2,0,False,56,SYNTHETIC,True
+2026-11-07,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,14,14,0,0,True,17,SYNTHETIC,True
+2026-11-07,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,53,41,12,0,False,41,SYNTHETIC,True
+2026-11-07,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,93,90,3,0,False,90,SYNTHETIC,True
+2026-11-07,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,62,56,6,0,False,56,SYNTHETIC,True
+2026-11-07,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,11,10,1,0,False,10,SYNTHETIC,True
+2026-11-07,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,35,26,9,0,False,26,SYNTHETIC,True
+2026-11-07,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,67,55,12,0,False,55,SYNTHETIC,True
+2026-11-08,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,73,73,0,0,True,87,SYNTHETIC,True
+2026-11-08,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,20,16,4,0,False,16,SYNTHETIC,True
+2026-11-08,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,68,66,2,0,False,66,SYNTHETIC,True
+2026-11-08,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,15,12,3,0,False,12,SYNTHETIC,True
+2026-11-08,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,46,42,4,0,False,42,SYNTHETIC,True
+2026-11-08,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,85,85,0,0,True,87,SYNTHETIC,True
+2026-11-08,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,48,44,4,0,False,44,SYNTHETIC,True
+2026-11-08,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,13,11,2,0,False,11,SYNTHETIC,True
+2026-11-08,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,39,29,10,0,False,29,SYNTHETIC,True
+2026-11-08,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,73,59,14,0,False,59,SYNTHETIC,True
+2026-11-09,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,138,131,7,0,False,131,SYNTHETIC,True
+2026-11-09,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,35,24,11,0,False,24,SYNTHETIC,True
+2026-11-09,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,103,90,13,0,False,90,SYNTHETIC,True
+2026-11-09,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,31,26,5,0,False,26,SYNTHETIC,True
+2026-11-09,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,81,65,16,0,False,65,SYNTHETIC,True
+2026-11-09,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,148,148,0,0,True,158,SYNTHETIC,True
+2026-11-09,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,86,86,0,0,True,94,SYNTHETIC,True
+2026-11-09,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,20,20,0,0,True,22,SYNTHETIC,True
+2026-11-09,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,59,59,0,0,True,68,SYNTHETIC,True
+2026-11-09,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,120,86,34,0,False,86,SYNTHETIC,True
+2026-11-10,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,148,148,0,0,True,149,SYNTHETIC,True
+2026-11-10,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,39,29,10,0,False,29,SYNTHETIC,True
+2026-11-10,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,122,103,19,0,False,103,SYNTHETIC,True
+2026-11-10,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,25,25,0,0,True,31,SYNTHETIC,True
+2026-11-10,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,90,72,18,0,False,72,SYNTHETIC,True
+2026-11-10,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,183,151,32,0,False,151,SYNTHETIC,True
+2026-11-10,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,99,77,22,0,False,77,SYNTHETIC,True
+2026-11-10,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,22,22,0,0,True,26,SYNTHETIC,True
+2026-11-10,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,65,56,9,0,False,56,SYNTHETIC,True
+2026-11-10,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,120,115,5,0,False,115,SYNTHETIC,True
+2026-11-11,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,142,142,0,0,True,154,SYNTHETIC,True
+2026-11-11,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,31,31,0,0,True,35,SYNTHETIC,True
+2026-11-11,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,107,107,0,0,True,107,SYNTHETIC,True
+2026-11-11,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,25,25,0,0,True,26,SYNTHETIC,True
+2026-11-11,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,87,64,23,0,False,64,SYNTHETIC,True
+2026-11-11,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,157,157,0,0,True,183,SYNTHETIC,True
+2026-11-11,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,99,91,8,0,False,91,SYNTHETIC,True
+2026-11-11,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,21,21,0,0,True,21,SYNTHETIC,True
+2026-11-11,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,62,55,7,0,False,55,SYNTHETIC,True
+2026-11-11,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,133,108,25,0,False,108,SYNTHETIC,True
+2026-11-12,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,127,127,0,0,True,133,SYNTHETIC,True
+2026-11-12,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,36,36,0,0,True,40,SYNTHETIC,True
+2026-11-12,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,124,103,21,0,False,103,SYNTHETIC,True
+2026-11-12,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,28,26,2,0,False,26,SYNTHETIC,True
+2026-11-12,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,78,66,12,0,False,66,SYNTHETIC,True
+2026-11-12,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,170,138,32,0,False,138,SYNTHETIC,True
+2026-11-12,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,101,94,7,0,False,94,SYNTHETIC,True
+2026-11-12,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,20,16,4,0,False,16,SYNTHETIC,True
+2026-11-12,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,64,64,0,0,True,71,SYNTHETIC,True
+2026-11-12,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,109,109,0,0,True,121,SYNTHETIC,True
+2026-11-13,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,149,121,28,0,False,121,SYNTHETIC,True
+2026-11-13,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,38,34,4,0,False,34,SYNTHETIC,True
+2026-11-13,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,114,114,0,0,True,119,SYNTHETIC,True
+2026-11-13,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,32,25,7,0,False,25,SYNTHETIC,True
+2026-11-13,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,83,73,10,0,False,73,SYNTHETIC,True
+2026-11-13,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,180,149,31,0,False,149,SYNTHETIC,True
+2026-11-13,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,95,92,3,0,False,92,SYNTHETIC,True
+2026-11-13,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,25,19,6,0,False,19,SYNTHETIC,True
+2026-11-13,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,72,60,12,0,False,60,SYNTHETIC,True
+2026-11-13,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,132,111,21,0,False,111,SYNTHETIC,True
+2026-11-14,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,78,74,4,0,False,74,SYNTHETIC,True
+2026-11-14,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,21,16,5,0,False,16,SYNTHETIC,True
+2026-11-14,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,72,47,25,0,False,47,SYNTHETIC,True
+2026-11-14,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,16,15,1,0,False,15,SYNTHETIC,True
+2026-11-14,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,51,51,0,0,True,51,SYNTHETIC,True
+2026-11-14,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,99,93,6,0,False,93,SYNTHETIC,True
+2026-11-14,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,63,45,18,0,False,45,SYNTHETIC,True
+2026-11-14,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,14,10,4,0,False,10,SYNTHETIC,True
+2026-11-14,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,37,35,2,0,False,35,SYNTHETIC,True
+2026-11-14,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,59,59,0,0,True,77,SYNTHETIC,True
+2026-11-15,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,83,83,0,0,True,97,SYNTHETIC,True
+2026-11-15,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekend,False,23,23,0,0,True,24,SYNTHETIC,True
+2026-11-15,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,62,61,1,0,False,61,SYNTHETIC,True
+2026-11-15,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekend,False,17,17,0,0,True,25,SYNTHETIC,True
+2026-11-15,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,50,41,9,0,False,41,SYNTHETIC,True
+2026-11-15,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekend,False,96,85,11,0,False,85,SYNTHETIC,True
+2026-11-15,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,55,55,0,0,True,58,SYNTHETIC,True
+2026-11-15,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekend,False,12,12,0,0,True,13,SYNTHETIC,True
+2026-11-15,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,42,38,4,0,False,38,SYNTHETIC,True
+2026-11-15,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekend,False,77,48,29,0,False,48,SYNTHETIC,True
+2026-11-16,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,132,120,12,0,False,120,SYNTHETIC,True
+2026-11-16,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,40,33,7,0,False,33,SYNTHETIC,True
+2026-11-16,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,104,96,8,0,False,96,SYNTHETIC,True
+2026-11-16,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,29,22,7,0,False,22,SYNTHETIC,True
+2026-11-16,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,78,72,6,0,False,72,SYNTHETIC,True
+2026-11-16,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,167,159,8,0,False,159,SYNTHETIC,True
+2026-11-16,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,102,98,4,0,False,98,SYNTHETIC,True
+2026-11-16,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,21,16,5,0,False,16,SYNTHETIC,True
+2026-11-16,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,66,64,2,0,False,64,SYNTHETIC,True
+2026-11-16,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,131,108,23,0,False,108,SYNTHETIC,True
+2026-11-17,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,169,140,29,0,False,140,SYNTHETIC,True
+2026-11-17,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,41,29,12,0,False,29,SYNTHETIC,True
+2026-11-17,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,103,91,12,0,False,91,SYNTHETIC,True
+2026-11-17,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,29,29,0,0,True,30,SYNTHETIC,True
+2026-11-17,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,92,54,38,0,False,54,SYNTHETIC,True
+2026-11-17,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,170,139,31,0,False,139,SYNTHETIC,True
+2026-11-17,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,92,86,6,0,False,86,SYNTHETIC,True
+2026-11-17,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,26,20,6,0,False,20,SYNTHETIC,True
+2026-11-17,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,74,59,15,0,False,59,SYNTHETIC,True
+2026-11-17,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,115,115,0,0,True,116,SYNTHETIC,True
+2026-11-18,Lunch,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,160,143,17,0,False,143,SYNTHETIC,True
+2026-11-18,Snacks,ITEM-01,Masala Veg Thali,Main Meal,42.0,75.0,Standard,High,4,0,Weekday,False,33,33,0,0,True,33,SYNTHETIC,True
+2026-11-18,Lunch,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,102,97,5,0,False,97,SYNTHETIC,True
+2026-11-18,Snacks,ITEM-02,Paneer Biryani Bowl,Main Meal,58.0,110.0,Premium,High,4,0,Weekday,False,25,25,0,0,True,26,SYNTHETIC,True
+2026-11-18,Lunch,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,93,78,15,0,False,78,SYNTHETIC,True
+2026-11-18,Snacks,ITEM-03,Samosa & Chutney (2pc),Snacks,12.0,25.0,Budget,Medium,6,0,Weekday,False,165,141,24,0,False,141,SYNTHETIC,True
+2026-11-18,Lunch,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,92,92,0,0,True,97,SYNTHETIC,True
+2026-11-18,Snacks,ITEM-04,Curd Rice & Pickle,Main Meal,26.0,50.0,Budget,High,5,0,Weekday,False,26,24,2,0,False,24,SYNTHETIC,True
+2026-11-18,Lunch,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,71,71,0,0,True,75,SYNTHETIC,True
+2026-11-18,Snacks,ITEM-05,Grilled Sandwich Combo,Fast Food,35.0,70.0,Standard,Medium,6,0,Weekday,False,111,111,0,0,True,128,SYNTHETIC,True
