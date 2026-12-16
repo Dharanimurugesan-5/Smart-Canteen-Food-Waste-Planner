@@ -3,11 +3,7 @@
 -- Complete MySQL 8.0 Database Schema
 -- =============================================================================
 
-CREATE DATABASE IF NOT EXISTS smart_canteen_db
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_unicode_ci;
-
-USE smart_canteen_db;
+USE railway;
 
 -- 1. Users (Canteen Managers & Admins)
 CREATE TABLE IF NOT EXISTS users (
